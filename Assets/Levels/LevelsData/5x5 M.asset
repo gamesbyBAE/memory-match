@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   rowNum: 5
   colNum: 5
-  levelTime: 60
+  levelTime: 45
   rewardTime: 10

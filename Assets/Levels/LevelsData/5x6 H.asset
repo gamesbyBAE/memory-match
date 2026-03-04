@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c10b8e6b384fe754a9b9c28225de23f3, type: 3}
   m_Name: 5x6 H
   m_EditorClassIdentifier: 
-  rowNum: 5
-  colNum: 6
+  rowNum: 6
+  colNum: 7
   levelTime: 90
   rewardTime: 15
